@@ -8,7 +8,7 @@ Email Me 👉 ✉️ **jg666435@gmail.com** For Collaboration/Project or Anythin
 - 👯 **I’m looking to collaborate on:** Enter your project name and info
 - 🤔 **I’m looking for help with:** Your project here
 - 💬 **Ask me about:** Collaboration, Tech Support
-- 📫 **How to reach me:** Enter your email here
+- 📫 **How to reach me:** jg666435@gmail.com
 - 😄 **Pronouns:** Jitu
 - ⚡ **Fun fact:** I Love Tech and Tech Love Me
 
