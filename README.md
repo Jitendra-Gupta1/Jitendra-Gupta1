@@ -9,12 +9,12 @@ Email Me 👉 ✉️ **jg666435@gmail.com** For Collaboration/Project or Anythin
 - 🤔 **I’m looking for help with:** Your project here
 - 💬 **Ask me about:** Collaboration, Tech Support
 - 📫 **How to reach me:** Enter your email here
-- 😄 **Pronouns:** Imran Sir
+- 😄 **Pronouns:** Jitu
 - ⚡ **Fun fact:** I Love Tech and Tech Love Me
 
 
 ## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/share/1TQGvGiGhZ/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/jitendra-gupta-25722a24) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://youtube.com/@bytechjitu?si=7InLB0o2OOutG39j) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jg666435@gmail.com) 
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/share/1TQGvGiGhZ/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/jitendra-gupta-25722a24) [![By Tech Jitu YouTube Channel](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@bytechjitu?si=7InLB0o2OOutG39j) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jg666435@gmail.com) 
 
 <!-- Snake Game Repo View -->
 
